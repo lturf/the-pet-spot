@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+    <head>
+        <title>The Pet Spot - Order Form</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="petspot.css" type="text/css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <header>
+            <a href="index.html"><img src="logo.png" width="445" height="85" alt="The Pet Spot Logo" /></a>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cats.html">Cats</a></li>
+                <li><a href="dogs.html">Dogs</a></li>
+                <li><a href="fish.html">Fish</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1 id="centerh1">Order Form</h1>
+            <img src="catfish.jpeg" width="320" height="230" alt="Cat and Fish" />
+
+            <form name="order" method="post" action="mailto:sales@thepetspot.com">
+                <h2>Shipping Information</h2>
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" required="required" /><br />
+
+                <label for="address">Address:</label>
+                <input type="text" name="address" id="address" required="required" /><br /><br />
+
+                <label for="shipmethod">Method:</label><br />
+                <input type="radio" name="shipmethod" id="overnight" value="Overnight" required="required" /> Overnight<br />
+                <input type="radio" name="shipmethod" id="twoday" value="Two-Day" required="required" /> Two-Day<br />
+                <input type="radio" name="shipmethod" id="standard" value="Standard" required="required" /> Standard<br /><br />
+
+                <h2>Items</h2>
+                <div id="items">
+                    <section>
+                        <h3>Cat</h3>
+                        <input type="checkbox" name="cat1" id="cat1" value="yes" />Fancy Feast Wet Food<br />
+                        <input type="checkbox" name="cat2" id="cat2" value="yes" />Meow Mix Dry Food<br />
+                        <input type="checkbox" name="cat3" id="cat3" value="yes" />Temptations Treats<br />
+                        <input type="checkbox" name="cat4" id="cat4" value="yes" />Arm &amp; Hammer Clay Litter<br />
+                        <input type="checkbox" name="cat5" id="cat5" value="yes" />Fresh Step Clay Litter<br />
+                        <input type="checkbox" name="cat6" id="cat6" value="yes" />Purina Clay Litter<br />
+                        <input type="checkbox" name="cat7" id="cat7" value="yes" />Whisker City Robotic Mouse<br />
+                        <input type="checkbox" name="cat8" id="cat8" value="yes" />Catstages Scratching Post<br />
+                        <input type="checkbox" name="cat9" id="cat9" value="yes" />Instincts Bird Toy<br /><br />
+                    </section>
+
+                    <section>
+                        <h3>Dog</h3>
+                        <input type="checkbox" name="dog1" id="dog1" value="yes" />Purina Dry Food<br />
+                        <input type="checkbox" name="dog2" id="dog2" value="yes" />Hill's Wet Canned Food<br />
+                        <input type="checkbox" name="dog3" id="dog3" value="yes" />Pedigree Dry Food<br />
+                        <input type="checkbox" name="dog4" id="dog4" value="yes" />KONG Crate Mat<br />
+                        <input type="checkbox" name="dog5" id="dog5" value="yes" />Top Paw Bed<br />
+                        <input type="checkbox" name="dog6" id="dog6" value="yes" />Arcadia Trail Bed<br />
+                        <input type="checkbox" name="dog7" id="dog7" value="yes" />KONG Duck Toy<br />
+                        <input type="checkbox" name="dog8" id="dog8" value="yes" />Joyhound Realistic Squirrel Toy<br />
+                        <input type="checkbox" name="dog9" id="dog9" value="yes" />Nylabone Dental Chew Toy<br /><br />
+                    </section>
+                    
+                    <section>
+                        <h3>Fish</h3>
+                        <input type="checkbox" name="fish1" id="fish1" value="yes" />Top Fin Betta Pellets<br />
+                        <input type="checkbox" name="fish2" id="fish2" value="yes" />Tetra Tropical Flakes<br />
+                        <input type="checkbox" name="fish3" id="fish3" value="yes" />GloFish Special Flakes<br />
+                        <input type="checkbox" name="fish4" id="fish4" value="yes" />Top Fin 5 Gal Starter Kit<br />
+                        <input type="checkbox" name="fish5" id="fish5" value="yes" />Aqueon Standard Rectangle Aquarium<br />
+                        <input type="checkbox" name="fish6" id="fish6" value="yes" />Top Fin Angled Aquarium<br />
+                        <input type="checkbox" name="fish7" id="fish7" value="yes" />Top Fin Premium Gravel<br />
+                        <input type="checkbox" name="fish8" id="fish8" value="yes" />Zoo Med Wood Ornament<br />
+                        <input type="checkbox" name="fish9" id="fish9" value="yes" />Top Fin Shipwreck Ornament<br /><br />
+                    </section>
+                </div>
+
+                <br /><br />
+                <input type="submit" value="Submit" />
+                <input type="reset" value="Clear" />
+                <br /><br />
+            </form>
+        </main>
+
+        <footer>
+            Copyright &#xA9; 2024 The Pet Spot<br />
+            <a href="mailto:email@thepetspot.com">email@thepetspot.com</a>
+        </footer>
+    </body>
+</html>
